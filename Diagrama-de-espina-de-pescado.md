@@ -1,1 +1,0 @@
-![Diagrama espina de pescado](https://i.imgur.com/mLZ5LXC.png)
